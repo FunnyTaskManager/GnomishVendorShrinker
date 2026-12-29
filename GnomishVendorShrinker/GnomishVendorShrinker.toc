@@ -1,4 +1,4 @@
-## Interface: 30300
+## Interface: 50400
 ## X-Curse-Packaged-Version: 3.3.0.6-Beta
 ## X-Curse-Project-Name: GnomishVendorShrinker
 ## X-Curse-Project-ID: gnomishvendorshrinker
@@ -6,7 +6,7 @@
 
 ## Title: GnomishVendorShrinker
 ## Notes: |@Version: 5@|Compact scrolling vendor frame
-## Author: Tekkub Stoutwrithe
+## Author: Sirus
 ## Version: 3.3.0.6
 ## SavedVariables: GnomishVendorShrinkerDB
 ## X-Website: http://www.tekkub.net/
