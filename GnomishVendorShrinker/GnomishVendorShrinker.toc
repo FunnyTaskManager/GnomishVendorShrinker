@@ -1,11 +1,12 @@
 ## Interface: 50400
+## X-SIRUS-VERSION: 1
 ## X-Curse-Packaged-Version: 3.3.0.6-Beta
 ## X-Curse-Project-Name: GnomishVendorShrinker
 ## X-Curse-Project-ID: gnomishvendorshrinker
 ## X-Curse-Repository-ID: wow/gnomishvendorshrinker/mainline
 
 ## Title: GnomishVendorShrinker
-## Notes: |@Version: 5@|Compact scrolling vendor frame
+## Notes: Compact scrolling vendor frame
 ## Author: Sirus
 ## Version: 3.3.0.6
 ## SavedVariables: GnomishVendorShrinkerDB
